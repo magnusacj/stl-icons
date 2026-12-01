@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
      data-title="Monetisation"
      data-tags="monetisation, monetization, revenue, new revenue, growth, business case">
-  <circle cx="8" cy="15" r="5"/><path d="M8 13.25v3.5"/><path d="M15 12.5l2.5-3 2 2 2-2.5M18.5 8h3v3"/><path d="M3 5h6M3 8h4"/>
+  <path d="M9 3h6l-1.5 3.25h-3zM10.5 6.25C6.5 8.5 4.5 12 4.5 15.5a5.5 5.5 0 0 0 5.5 5.5h4a5.5 5.5 0 0 0 5.5-5.5c0-3.5-2-7-6-9.25"/><path d="M14.19 18.25H9.82V17.29H14.18ZM12.98 15.86H9.81V14.92H12.98ZM11.66 13.97 11.76 16.46Q11.77 16.87 11.59 17.16Q11.42 17.45 11 17.64L10.22 17.29Q10.35 17.25 10.41 17.14Q10.48 17.02 10.49 16.85Q10.51 16.69 10.51 16.53L10.43 13.97Q10.43 13.4 10.66 13Q10.9 12.6 11.31 12.38Q11.73 12.17 12.29 12.17Q12.89 12.17 13.31 12.39Q13.73 12.6 13.94 12.98Q14.16 13.37 14.16 13.88H12.98Q12.98 13.6 12.89 13.44Q12.8 13.28 12.64 13.2Q12.48 13.13 12.29 13.13Q12.11 13.13 11.96 13.23Q11.82 13.32 11.74 13.51Q11.66 13.69 11.66 13.97Z" fill="currentColor" stroke="none"/>
 </svg>

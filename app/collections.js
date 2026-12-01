@@ -19,7 +19,7 @@ window.STL_COLLECTIONS = [
             'stl:fibre', 'stl:satellite-ntn', 'stl:operator', 'stl:network-api', 'stl:naas', 'stl:telco-cloud', 'stl:mec',
             'stl:hyperscale-data-centre', 'stl:edge-data-centre', 'stl:colocation', 'stl:server-rack', 'stl:sovereign-cloud',
             'stl:telco-ai', 'stl:generative-ai', 'stl:ai-agent', 'stl:ai-chip', 'stl:ai-factory', 'stl:network-security',
-            'stl:iot', 'stl:smart-factory', 'stl:b2b2x', 'stl:managed-service', 'stl:monetisation', 'stl:market-sizing',
+            'stl:iot', 'stl:smart-factory', 'stl:managed-service', 'stl:monetisation', 'stl:market-sizing',
             'stl:roadmap', 'stl:partner-ecosystem', 'stl:net-zero', 'stl:infraco', 'stl:techco'
         ]
     },
@@ -134,9 +134,9 @@ window.STL_COLLECTIONS = [
             'tabler:hierarchy|decision tree', 'tabler:wand|ai magic, automation', 'tabler:atom|research',
             'tabler:math-function|algorithm, model', 'tabler:chart-dots-3|data, analytics', 'tabler:graph|analytics',
             'tabler:database|data', 'tabler:eye|computer vision',
-            'carbon:ai', 'carbon:bot', 'carbon:chat-bot', 'carbon:machine-learning-model', 'carbon:machine-learning',
+            'carbon:bot', 'carbon:chat-bot', 'carbon:machine-learning-model', 'carbon:machine-learning',
             'carbon:model', 'carbon:chart-network|knowledge graph', 'carbon:decision-tree', 'carbon:idea|insight',
-            'carbon:ai-launch', 'carbon:analytics'
+            'carbon:analytics'
         ]
     },
     {
@@ -146,7 +146,7 @@ window.STL_COLLECTIONS = [
             'stl:private-network', 'stl:iot', 'stl:wan', 'stl:lan', 'stl:managed-service', 'stl:smart-factory',
             'stl:industrial-robot', 'stl:connected-car', 'stl:logistics', 'stl:smart-port', 'stl:smart-city', 'stl:connected-health',
             'stl:payments', 'stl:storefront', 'stl:smart-meter', 'stl:agritech', 'stl:mining', 'stl:mission-critical',
-            'stl:defence', 'stl:stadium-venue', 'stl:smb', 'stl:b2b2x', 'stl:on-premise-edge',
+            'stl:defence', 'stl:stadium-venue', 'stl:smb', 'stl:on-premise-edge',
             'tabler:building|enterprise, office, company', 'tabler:building-skyscraper|corporate, city',
             'tabler:building-factory|manufacturing, industry 4.0', 'tabler:building-hospital|healthcare',
             'tabler:building-bank|financial services, banking', 'tabler:building-store|retail',
@@ -155,8 +155,7 @@ window.STL_COLLECTIONS = [
             'tabler:car|automotive, connected car', 'tabler:plane|aviation, airport', 'tabler:ship|maritime, port',
             'tabler:train|rail, transport', 'tabler:tractor|agriculture', 'tabler:bolt|energy, utilities',
             'tabler:school|education', 'tabler:shopping-cart|retail, ecommerce', 'tabler:home|residential, consumer',
-            'tabler:smart-home', 'tabler:drone', 'tabler:device-cctv|video surveillance, security',
-            'tabler:heartbeat|health', 'tabler:stethoscope|healthcare', 'tabler:briefcase|business, smb, sme',
+            'tabler:smart-home', 'tabler:drone', 'tabler:heartbeat|health', 'tabler:stethoscope|healthcare', 'tabler:briefcase|business, smb, sme',
             'tabler:users|customers', 'tabler:user|consumer, person',
             'carbon:industry', 'carbon:hospital', 'carbon:delivery-truck', 'carbon:vehicle-connected|connected car',
             'carbon:drone', 'carbon:finance|financial services', 'carbon:store|retail'
@@ -196,15 +195,13 @@ window.STL_COLLECTIONS = [
             'stl:infraco', 'stl:techco', 'stl:servco', 'stl:wholesale', 'stl:m-and-a', 'stl:business-model', 'stl:monetisation',
             'stl:arpu', 'stl:cost-reduction', 'stl:capex', 'stl:market-sizing', 'stl:benchmarking', 'stl:go-to-market',
             'stl:roadmap', 'stl:customer-research', 'stl:expert-network', 'stl:regulation', 'stl:skills', 'stl:innovation',
-            'stl:organisational-change', 'stl:partner-ecosystem', 'stl:platform', 'stl:as-a-service', 'stl:b2b2x',
-            'tabler:chart-bar', 'tabler:chart-line', 'tabler:chart-pie', 'tabler:chart-arrows-vertical',
+            'stl:organisational-change', 'stl:partner-ecosystem', 'stl:platform', 'stl:as-a-service', 'tabler:chart-bar', 'tabler:chart-line', 'tabler:chart-pie', 'tabler:chart-arrows-vertical',
             'tabler:trending-up|growth', 'tabler:trending-down|decline', 'tabler:target|goal, objective',
             'tabler:target-arrow|focus, aim', 'tabler:bulb|idea, insight, innovation', 'tabler:rocket|launch, growth',
             'tabler:puzzle|solution, fit', 'tabler:briefcase|business', 'tabler:presentation',
             'tabler:report-analytics|report, research', 'tabler:coins|revenue, money', 'tabler:cash|money',
             'tabler:currency-pound', 'tabler:currency-dollar', 'tabler:currency-euro', 'tabler:receipt|cost, billing',
-            'tabler:scale|regulation, balance', 'tabler:gavel|regulation, legal, policy', 'carbon:partnership|handshake, deal',
-            'tabler:users|team, people', 'tabler:users-group|stakeholders', 'tabler:user-check', 'tabler:user-search|hiring',
+            'tabler:scale|regulation, balance', 'tabler:gavel|regulation, legal, policy', 'tabler:users|team, people', 'tabler:users-group|stakeholders', 'tabler:user-check', 'tabler:user-search|hiring',
             'tabler:shield-check|trust, compliance', 'tabler:checklist|plan', 'tabler:list-check',
             'tabler:calendar', 'tabler:clock|time', 'tabler:map|roadmap', 'tabler:flag|milestone',
             'tabler:route|journey, roadmap', 'tabler:compass|strategy, direction', 'tabler:adjustments|options',

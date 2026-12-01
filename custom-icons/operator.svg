@@ -1,9 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
      data-title="Telecoms operator"
      data-tags="operator, telco, mno, mobile network operator, carrier, csp, communications service provider, isp">
-  <rect x="5" y="10" width="10" height="11"/>
-  <rect x="15" y="14" width="4.5" height="7"/>
-  <path d="M7.75 13.5h1M11.25 13.5h1M7.75 17h1M11.25 17h1M3 21h18M10 10V5.5"/>
-  <circle cx="10" cy="4.5" r="1"/>
-  <path d="M7.38 2.66a3.2 3.2 0 0 0 0 3.68M12.62 2.66a3.2 3.2 0 0 1 0 3.68"/>
+  <path d="M6.5 2.5h7.5l4 4v13a1.5 1.5 0 0 1-1.5 1.5h-10A1.5 1.5 0 0 1 5 19.5V4A1.5 1.5 0 0 1 6.5 2.5z"/><circle cx="11.5" cy="9.5" r="1"/><path d="M11.5 10.5L9 17.5M11.5 10.5L14 17.5M8.5 17.5h6"/><path d="M8.88 7.66a3.2 3.2 0 0 0 0 3.68M14.12 7.66a3.2 3.2 0 0 1 0 3.68"/>
 </svg>
