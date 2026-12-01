@@ -2907,5 +2907,82 @@
    "Towers, fibre & infrastructure"
   ],
   "source": "https://www.nexus-infrastructure.com/"
+ },
+ {
+  "name": "nscale",
+  "title": "Nscale",
+  "file": "nscale.png",
+  "category": "Data centre operators",
+  "tags": [
+   "Data centre operators",
+   "nscale",
+   "ai cloud",
+   "neocloud",
+   "gpu cloud",
+   "ai data centre"
+  ]
+ },
+ {
+  "name": "nlighten",
+  "title": "nLighten",
+  "file": "nlighten.png",
+  "category": "Data centre operators",
+  "tags": [
+   "Data centre operators",
+   "nlighten",
+   "edge data centre",
+   "colocation"
+  ]
+ },
+ {
+  "name": "pulsant",
+  "title": "Pulsant",
+  "file": "pulsant.png",
+  "category": "Data centre operators",
+  "tags": [
+   "Data centre operators",
+   "pulsant",
+   "edge data centre",
+   "colocation",
+   "uk"
+  ]
+ },
+ {
+  "name": "atlasedge",
+  "title": "AtlasEdge",
+  "file": "atlasedge.png",
+  "category": "Data centre operators",
+  "tags": [
+   "Data centre operators",
+   "atlasedge",
+   "atlas edge",
+   "edge data centre",
+   "colocation"
+  ]
+ },
+ {
+  "name": "iron-mountain",
+  "title": "Iron Mountain",
+  "file": "iron-mountain.png",
+  "category": "Data centre operators",
+  "tags": [
+   "Data centre operators",
+   "iron mountain",
+   "data centre",
+   "colocation"
+  ]
+ },
+ {
+  "name": "asanti",
+  "title": "Asanti",
+  "file": "asanti.png",
+  "category": "Data centre operators",
+  "tags": [
+   "Data centre operators",
+   "asanti",
+   "data centre",
+   "colocation",
+   "uk"
+  ]
  }
 ]
