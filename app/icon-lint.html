@@ -6,7 +6,7 @@
 <style>
   body { font: 13px 'Segoe UI', sans-serif; margin: 16px; color: #282f4c; }
   .row { display: flex; gap: 12px; align-items: center; border-bottom: 1px solid #eee; padding: 6px 0; }
-  .row svg { width: 72px; height: 72px; background: #fafafa; border: 1px solid #ddd; }
+  .row svg, .row canvas { width: 72px; height: 72px; background: #fafafa; border: 1px solid #ddd; }
   .ok { color: #00a862; } .bad { color: #e2051c; }
   code { font-size: 11px; color: #5e6378; }
 </style>
@@ -14,7 +14,9 @@
 <body>
 <h1>STL icon lint</h1>
 <p>Checks every icon in <code>manifests/stl.json</code> against the style guide (see <code>ICON-STYLE-GUIDE.md</code>):
-near-miss strokes (closer than 1px without joining), doubled strokes, and geometry outside the safe area.</p>
+near-miss strokes (closer than 1px without joining), doubled strokes, and geometry outside the safe area.
+The second image marks in red every point where separate shapes touch: check those by eye, since a deliberate join
+(a mast leg meeting its node) is fine but lines running into each other are not.</p>
 <div id="summary">Running...</div>
 <div id="results"></div>
 <script>
@@ -103,6 +105,18 @@ async function lintIcon(icon) {
     const touches = parts.map((_, i) => parts.map((__, j) => i !== j && overlap(masks[i], masks[j]) > 0));
     // Lines that both join the same shape (spokes from a node, legs from a mast top) may converge there
     const shareJunction = (i, j) => touches[i].some((t, k) => t && touches[j][k]);
+    // Touch map: every pixel where two separate strokes meet, drawn in red for a visual check of clashes
+    const touch = document.createElement('canvas');
+    touch.width = touch.height = SIZE;
+    touch.title = 'Red = where separate shapes touch. Joins are fine; lines running into each other are not.';
+    const tctx = touch.getContext('2d');
+    tctx.fillStyle = '#c3cfdd';
+    for (let k = 0; k < whole.length; k++) if (whole[k]) tctx.fillRect(k % SIZE, (k / SIZE) | 0, 1, 1);
+    tctx.fillStyle = '#e2051c';
+    for (let i = 0; i < parts.length; i++) for (let j = i + 1; j < parts.length; j++)
+        for (let k = 0; k < whole.length; k++) if (masks[i][k] && masks[j][k]) tctx.fillRect(k % SIZE, (k / SIZE) | 0, 1, 1);
+    issues.touch = touch;
+
     for (let i = 0; i < parts.length; i++) {
         for (let j = i + 1; j < parts.length; j++) {
             const real = overlap(masks[i], masks[j]);
@@ -128,6 +142,7 @@ async function lintIcon(icon) {
         results.insertAdjacentHTML('beforeend', `<div class="row"><svg viewBox="${icon.svg.viewBox}">${icon.svg.content}</svg>` +
             `<div><b>${icon.name}</b> <span class="${issues.length ? 'bad' : 'ok'}">${issues.length ? issues.length + ' issue(s)' : 'OK'}</span>` +
             issues.map(s => `<br><code>${s.replace(/</g, '&lt;')}</code>`).join('') + '</div></div>');
+        results.lastElementChild.insertBefore(issues.touch, results.lastElementChild.children[1]);
     }
     document.getElementById('summary').textContent = `${data.icons.length} icons checked, ${bad} with issues`;
     window.lintReport = report;

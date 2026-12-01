@@ -1,7 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
      data-title="Fixed wireless access (FWA)"
      data-tags="fwa, fixed wireless access, home broadband, 5g broadband, cpe, residential, wireless home">
-  <path d="M4 11.5L12 5l8 6.5M6 10v11h12V10M10.5 21v-5h3v5"/>
-  <path d="M16.5 8.6V4"/>
-  <path d="M13.88 2.16a3.2 3.2 0 0 0 0 3.68M19.12 2.16a3.2 3.2 0 0 1 0 3.68"/>
+  <path d="M3 15L12 8l9 7M5 13.5V21h14v-7.5M10.5 21v-4.5h3V21"/><circle cx="12" cy="4" r="1"/><path d="M12 5v3"/><path d="M9.38 2.16a3.2 3.2 0 0 0 0 3.68M14.62 2.16a3.2 3.2 0 0 1 0 3.68"/>
 </svg>

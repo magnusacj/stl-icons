@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
      data-title="Beamforming"
      data-tags="beamforming, beam steering, mmwave, massive mimo, directional, radio beam">
-  <circle cx="5" cy="4" r="1"/><path d="M5 5L2.5 21M5 5L7.5 21M2 21h6"/><path d="M6 4L15.5 9.5M6 4L15.5 16"/><rect x="15.5" y="8" width="6" height="12" rx="1.25"/><path d="M17.75 17.75h1.5"/>
+  <circle cx="5" cy="8" r="1"/><path d="M5 9L2.5 21M5 9L7.5 21M2 21h6"/><path d="M8.24 6.69a3.5 3.5 0 0 1 0 2.62M10.33 5.84a5.75 5.75 0 0 1 0 4.32M12.42 5a8 8 0 0 1 0 6"/><rect x="15.5" y="3" width="6" height="10" rx="1.25"/><path d="M17.75 10.75h1.5"/>
 </svg>
