@@ -2,7 +2,6 @@
 
 Usage: python scripts/redraw_icons.py <Roboto-Bold.ttf> custom-icons   (Roboto Bold from Google Fonts)
 """
-"""
 import math, os, re, sys
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
